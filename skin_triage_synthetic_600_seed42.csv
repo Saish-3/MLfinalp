@@ -1,0 +1,601 @@
+record_id,erythema,scaling,itching,age,family_history,lesion_group,source_row
+ST-0001,mild,Severe,severe,29,no,Psoriasis,123
+ST-0002,severe,moderate,mild,25,no,Pityriasis rosea,257
+ST-0003,mild,mild,severe,29,no,Chronic dermatitis,92
+ST-0004,severe,severe,moderate,43,no,Psoriasis,102
+ST-0005,severe,severe,none,25,no,Psoriasis,69
+ST-0006,severe,severe,moderate,14,no,Lichen planus,162
+ST-0007,severe,moderate,none,59,no,Psoriasis,207
+ST-0008,moderate,moderate,mild,36,no,Pityriasis rosea,345
+ST-0009,moderate,moderate,mild,61,yes,Psoriasis,233
+ST-0010,severe,mild,Moderate,31,no,Lichen planus,50
+ST-0011,severe,severe,none,33,yes,Psoriasis,17
+ST-0012,mild,mild,mild,39,no,Psoriasis,107
+ST-0013,moderate,moderate,mild,62,yes,Psoriasis,273
+ST-0014,moderate,moderate,none,11,no,Pityriasis rubra pilaris,344
+ST-0015,moderate,mild,mild,43,no,Lichen planus,287
+ST-0016,moderate,severe,mild,22,no,Seborrheic dermatitis,125
+ST-0017,severe, severe ,none,56,no,Psoriasis,181
+ST-0018,moderate,moderate,none,30,NO,Seborrheic dermatitis,198
+ST-0019,moderate,moderate,mild,22, no ,Seborrheic dermatitis,125
+ST-0020,severe,moderate,mild,19,no,Psoriasis,42
+ST-0021,severe,moderate,none,29,no,Psoriasis,245
+ST-0022, mild ,mild,mild,15,no,Pityriasis rubra pilaris,26
+ST-0023,mild,mild,mild,37,no,Chronic dermatitis,62
+ST-0024,severe,moderate,none,9,no,Pityriasis rubra pilaris,240
+ST-0025,moderate,severe,moderate,50,no,Lichen planus,4
+ST-0026,mild,Mild,severe,18,no,Chronic dermatitis,19
+ST-0027,mild,severe,none,62,no,Psoriasis,182
+ST-0028,moderate,moderate,severe,39,no,Psoriasis,131
+ST-0029,mild,mild,severe,36,no,Chronic dermatitis,265
+ST-0030,moderate,moderate,none,33,no,Pityriasis rosea,345
+ST-0031,moderate,moderate,none,19,no,Pityriasis rubra pilaris,344
+ST-0032,severe,moderate,none,52,no,Psoriasis,172
+ST-0033,severe,severe,none,23,no,Psoriasis,69
+ST-0034,severe,moderate,severe,42,no,Seborrheic dermatitis,28
+ST-0035,moderate,moderate,moderate,37,no,Seborrheic dermatitis,158
+ST-0036,moderate,moderate,none,32,NO,Pityriasis rosea,9
+ST-0037,severe,moderate,mild,20,no,Psoriasis,42
+ST-0038,none,mild,severe,32,no,Chronic dermatitis,44
+ST-0039,moderate,mild,moderate,11,no,Pityriasis rosea,129
+ST-0040,severe,severe,moderate,33,no,Seborrheic dermatitis,120
+ST-0041,moderate,mild,severe,22,no,Lichen planus,38
+ST-0042,moderate,severe,none,25,no,Psoriasis,180
+ST-0043,moderate,moderate,moderate,45,no,Chronic dermatitis,204
+ST-0044,severe,moderate,none,12,yes,Pityriasis rubra pilaris,348
+ST-0045,moderate, Mild,none,32,no,Psoriasis,294
+ST-0046,severe,moderate,none,32,yes,Psoriasis,194
+ST-0047,moderate,moderate,mild,42,no,Pityriasis rosea,221
+ST-0048,moderate,moderate,none,20,no,Psoriasis,305
+ST-0049,moderate,moderate,moderate,73,yes,Psoriasis,356
+ST-0050,mild, Mild,moderate,69,no,Chronic dermatitis,341
+ST-0051,severe,moderate,none,54,no,Seborrheic dermatitis,21
+ST-0052,mild,moderate,none,35,no,Seborrheic dermatitis,198
+ST-0053,none,mild,mild,15,no,Psoriasis,88
+ST-0054,mild,mild,moderate,36,no,Chronic dermatitis,203
+ST-0055,severe,moderate,none,10,yes,Pityriasis rubra pilaris,348
+ST-0056,moderate,none,none,61,no,Lichen planus,49
+ST-0057,severe,moderate,none,55,no,Seborrheic dermatitis,197
+ST-0058,severe,moderate,none,44,yes,Psoriasis,310
+ST-0059,moderate,severe,none,8,yes,Psoriasis,13
+ST-0060,severe,moderate,none,53,no,Seborrheic dermatitis,21
+ST-0061,severe,severe,severe,27,no,Psoriasis,139
+ST-0062,moderate,moderate,mild,40,no,Psoriasis,275
+ST-0063,moderate,severe,severe,39,no,Lichen planus,191
+ST-0064,mild,mild,moderate,21,no,Chronic dermatitis,200
+ST-0065,mild,mild,mild,33,no,Chronic dermatitis,203
+ST-0066,moderate,moderate,none,26,no,Psoriasis,305
+ST-0067,moderate,moderate,moderate,45,no,Chronic dermatitis,22
+ST-0068,mild,moderate,none,17,no,Pityriasis rubra pilaris,344
+ST-0069,severe,moderate,none,34,no,Psoriasis,176
+ST-0070,moderate,mild,moderate,28,no,Lichen planus,253
+ST-0071,Moderate,severe,severe,35,no,Lichen planus,191
+ST-0072,severe,severe,none,46,yes,Psoriasis,39
+ST-0073,moderate,moderate,mild,36,no,Pityriasis rosea,261
+ST-0074,severe, Moderate,severe,17,no,Lichen planus,313
+ST-0075,moderate,mild,none,37,no,Pityriasis rosea,303
+ST-0076,none,mild,moderate,48,no,Chronic dermatitis,54
+ST-0077,moderate,mild,severe,26, no ,Lichen planus,38
+ST-0078, severe ,moderate,mild,37,no,Seborrheic dermatitis,76
+ST-0079,Mild,mild,severe,34,no,Chronic dermatitis,333
+ST-0080,moderate,moderate,none,25,no,Pityriasis rosea,322
+ST-0081,severe,mild,moderate,33,no,Lichen planus,50
+ST-0082,moderate,moderate,mild,21,no,Pityriasis rosea,328
+ST-0083,moderate,moderate,none,10,yes,Pityriasis rubra pilaris,266
+ST-0084,moderate,Moderate,severe,36,no,Lichen planus,314
+ST-0085,moderate,mild,none,43,yes,Psoriasis,61
+ST-0086,severe,moderate,severe,63,no,Psoriasis,242
+ST-0087,moderate,moderate,none,57,no,Psoriasis,246
+ST-0088,mild,severe,mild,41,no,Seborrheic dermatitis,104
+ST-0089,severe,moderate,mild,33,no,Lichen planus,132
+ST-0090,moderate,moderate,severe,30,no,Seborrheic dermatitis,64
+ST-0091,severe,mild,severe,24,no,Seborrheic dermatitis,186
+ST-0092,mild,none,moderate,27,no,Chronic dermatitis,154
+ST-0093,moderate,moderate,none,33,no,Psoriasis,340
+ST-0094,moderate,mild,severe,31,no,Lichen planus,143
+ST-0095,mild,moderate,moderate,29,no,Seborrheic dermatitis,150
+ST-0096,moderate,moderate,mild,30,no,Seborrheic dermatitis,70
+ST-0097,severe,moderate,severe,47,no,Seborrheic dermatitis,146
+ST-0098,moderate,moderate,none,43,no,Psoriasis,357
+ST-0099,mild,moderate,moderate,26,no,Pityriasis rosea,118
+ST-0100,moderate,moderate,none,49,no,Psoriasis,317
+ST-0101,severe,moderate,none,34,no,Psoriasis,176
+ST-0102,moderate,moderate,mild,30,no,Seborrheic dermatitis,70
+ST-0103,mild,mild,severe,11,no,Chronic dermatitis,222
+ST-0104,moderate,moderate,moderate,27,no,Lichen planus,290
+ST-0105,moderate,moderate,none,61,no,Psoriasis,247
+ST-0106,severe, moderate ,none,31,no,Pityriasis rosea,220
+ST-0107,moderate, Severe,mild,26,no,Psoriasis,358
+ST-0108,severe,severe,moderate,33,no,Seborrheic dermatitis,120
+ST-0109,moderate,mild,moderate,35,NO,Seborrheic dermatitis,158
+ST-0110,moderate,moderate,none,23,no,Pityriasis rosea,8
+ST-0111,moderate,severe,mild,47,no,Seborrheic dermatitis,286
+ST-0112,moderate,moderate,none,20,no,Pityriasis rosea,8
+ST-0113,moderate,moderate,none,7,no,Pityriasis rubra pilaris,126
+ST-0114,moderate,moderate,none,11,yes,Pityriasis rubra pilaris,163
+ST-0115,severe,moderate,severe,44,no,Lichen planus,217
+ST-0116,moderate,moderate,moderate,51,no,Lichen planus,117
+ST-0117,moderate,severe, Severe,29,no,Lichen planus,215
+ST-0118,moderate,moderate,mild,35,no,Psoriasis,311
+ST-0119,mild,mild,none,39,no,Chronic dermatitis,112
+ST-0120,severe,severe, mild ,47,no,Pityriasis rosea,218
+ST-0121,moderate,moderate,none,52,no,Psoriasis,319
+ST-0122,severe,moderate,mild,11,no,Psoriasis,42
+ST-0123,mild,mild,severe,46,no,Lichen planus,29
+ST-0124,moderate,mild,severe,63,no,Chronic dermatitis,298
+ST-0125,moderate,severe,severe,31,no,Seborrheic dermatitis,59
+ST-0126,moderate,severe,none,72,no,Psoriasis,211
+ST-0127,moderate,moderate,none,12,yes,Pityriasis rubra pilaris,99
+ST-0128,moderate,moderate,severe,41,no,Lichen planus,113
+ST-0129,severe,mild,mild,15,yes,Pityriasis rubra pilaris,267
+ST-0130,moderate,moderate,moderate,74,no,Pityriasis rosea,136
+ST-0131,severe,moderate,severe,60,NO,Psoriasis,242
+ST-0132,moderate,none,none,17,no,Pityriasis rubra pilaris,71
+ST-0133,moderate,mild,moderate,62,no,Psoriasis,77
+ST-0134,severe,moderate,moderate,26,no,Psoriasis,124
+ST-0135,severe,moderate,mild,23,no,Pityriasis rosea,257
+ST-0136,moderate,mild,moderate,23,no,Seborrheic dermatitis,82
+ST-0137,moderate,moderate,none,20,no,Psoriasis,189
+ST-0138,moderate,mild,mild,50,no,Psoriasis,318
+ST-0139,moderate,moderate,severe,52,no,Lichen planus,302
+ST-0140,moderate,moderate,none,44,yes,Psoriasis,33
+ST-0141,severe,mild,mild,13,no,Psoriasis,304
+ST-0142,mild,moderate,Mild,35,no,Seborrheic dermatitis,104
+ST-0143,severe,moderate,none,52,yes,Psoriasis,205
+ST-0144,moderate,severe,none,28,yes,Psoriasis,292
+ST-0145,moderate,moderate,none,29,no,Chronic dermatitis,133
+ST-0146,severe,moderate,mild,37,yes,Psoriasis,63
+ST-0147,mild,mild,severe,52,no,Lichen planus,327
+ST-0148,severe,moderate,mild,23, no ,Pityriasis rosea,257
+ST-0149,mild,SEVERE,none,68,no,Psoriasis,211
+ST-0150,severe,severe,mild,43,yes,Psoriasis,39
+ST-0151,moderate,moderate,none,5,no,Pityriasis rubra pilaris,349
+ST-0152,severe,severe,moderate,41,no,Chronic dermatitis,68
+ST-0153,severe,moderate,severe,21,no,Lichen planus,162
+ST-0154,moderate,moderate,moderate,53,no,Lichen planus,117
+ST-0155,moderate,mild,severe,37,no,Chronic dermatitis,224
+ST-0156,severe,moderate,Mild,51,no,Seborrheic dermatitis,159
+ST-0157,moderate,moderate,severe,29,no,Psoriasis,85
+ST-0158,moderate,mild,none,21,no,Pityriasis rosea,361
+ST-0159,severe,severe,none,41,yes,Psoriasis,17
+ST-0160,moderate,moderate,mild,46,no,Psoriasis,317
+ST-0161,moderate,moderate,moderate,39,no,Lichen planus,179
+ST-0162,severe,moderate,moderate,20, no ,Seborrheic dermatitis,186
+ST-0163,moderate,moderate,mild,51,no,Psoriasis,318
+ST-0164,mild,mild,none,26,no,Pityriasis rosea,58
+ST-0165,moderate,moderate,moderate,50,no,Lichen planus,127
+ST-0166,severe,moderate,none,41,no,Psoriasis,365
+ST-0167,mild,mild,moderate,45,no,Lichen planus,170
+ST-0168,moderate,moderate,mild,20,no,Seborrheic dermatitis,100
+ST-0169,moderate,moderate,moderate,45,no,Chronic dermatitis,22
+ST-0170,severe,moderate,moderate,33,no,Lichen planus,301
+ST-0171,mild,moderate,none,52,no,Seborrheic dermatitis,40
+ST-0172,severe,MODERATE,severe,52,no,Lichen planus,196
+ST-0173, Severe,mild,mild,33,no,Chronic dermatitis,338
+ST-0174,moderate,moderate,mild,47,no,Lichen planus,364
+ST-0175,moderate,mild,moderate,57,no,Psoriasis,77
+ST-0176,severe,moderate,none,29,YES,Psoriasis,194
+ST-0177,moderate,mild,moderate,37,no,Chronic dermatitis,225
+ST-0178,moderate,severe,none,26,no,Psoriasis,180
+ST-0179,moderate,severe,moderate,66,no,Psoriasis,166
+ST-0180,moderate,moderate,mild,31,no,Seborrheic dermatitis,360
+ST-0181, severe ,moderate, none,23,no,Psoriasis,183
+ST-0182,moderate,mild, Mild,12,no,Seborrheic dermatitis,37
+ST-0183,moderate,moderate,mild,11,yes,Pityriasis rubra pilaris,266
+ST-0184,moderate,mild, Severe,45,no,Pityriasis rosea,46
+ST-0185, mild ,moderate,none,34,no,Pityriasis rosea,260
+ST-0186,moderate,mild,severe,23,no,Lichen planus,94
+ST-0187,moderate,Mild,severe,28,no,Lichen planus,2
+ST-0188,moderate, mild ,none,21,no,Pityriasis rosea,306
+ST-0189,moderate,moderate,moderate,39,no,Lichen planus,252
+ST-0190,mild,moderate,severe,31,no,Seborrheic dermatitis,150
+ST-0191,moderate,none,moderate,16,no,Pityriasis rosea,129
+ST-0192,moderate,none,severe,30,no,Chronic dermatitis,24
+ST-0193,moderate,moderate,none,21,no,Psoriasis,183
+ST-0194,moderate,severe,severe,46,no,Seborrheic dermatitis,231
+ST-0195,moderate,mild,none,25,no,Pityriasis rosea,361
+ST-0196,severe,severe,moderate,24,no,Seborrheic dermatitis,12
+ST-0197,severe,mild,none,30,no,Pityriasis rosea,220
+ST-0198,moderate,moderate,severe,49,no,Lichen planus,190
+ST-0199,mild,Mild,moderate,28,No,Chronic dermatitis,92
+ST-0200,severe,moderate,moderate,51,no,Psoriasis,30
+ST-0201,severe,moderate,none,55,no,Psoriasis,319
+ST-0202,moderate,moderate,mild,32,no,Pityriasis rosea,9
+ST-0203,moderate,none,none,28,no,Pityriasis rosea,361
+ST-0204,Mild,moderate,mild,35,no,Seborrheic dermatitis,104
+ST-0205,mild,moderate,moderate,33,no,Seborrheic dermatitis,150
+ST-0206,moderate,moderate,severe,19,no,Lichen planus,111
+ST-0207,moderate,moderate,mild,19,no,Seborrheic dermatitis,100
+ST-0208,moderate,moderate,moderate,30,no,Lichen planus,290
+ST-0209,moderate,moderate,severe,16,no,Seborrheic dermatitis,11
+ST-0210,moderate,MILD,none,34,no,Pityriasis rosea,256
+ST-0211,severe,mild,none,28,no,Chronic dermatitis,134
+ST-0212,moderate,moderate,severe,48,no,Chronic dermatitis,299
+ST-0213,none,mild,moderate,40,no,Chronic dermatitis,297
+ST-0214,severe,moderate,none,58,yes,Psoriasis,205
+ST-0215,moderate,moderate,moderate,28,no,Seborrheic dermatitis,185
+ST-0216,moderate,moderate,moderate,23,no,Psoriasis,98
+ST-0217,mild,mild,mild,43,no,Lichen planus,72
+ST-0218,MODERATE,severe,moderate,55,yes,Psoriasis,273
+ST-0219,moderate,Mild,mild,40,no,Chronic dermatitis,62
+ST-0220,severe,moderate,mild,57,no,Psoriasis,181
+ST-0221,moderate,moderate,mild,48,no,Psoriasis,293
+ST-0222,moderate,moderate,mild,36,no,Pityriasis rosea,345
+ST-0223,severe,moderate,none,45,No,Psoriasis,210
+ST-0224,moderate,moderate,severe,24,no,Lichen planus,300
+ST-0225,moderate,mild,moderate,51,no,Lichen planus,339
+ST-0226,moderate,moderate,none,25,no,Pityriasis rosea,361
+ST-0227,severe,moderate,moderate,55,no,Lichen planus,214
+ST-0228,severe,MODERATE,severe,43,no,Lichen planus,217
+ST-0229,moderate,mild,none,36,no,Psoriasis,294
+ST-0230,moderate,mild,severe,49,no,Lichen planus,315
+ST-0231,moderate,mild,none,36,yes,Psoriasis,244
+ST-0232,mild,moderate,none,40,no,Pityriasis rosea,51
+ST-0233,severe,moderate,moderate,7,no,Seborrheic dermatitis,31
+ST-0234,mild,mild,moderate,33,no,Chronic dermatitis,297
+ST-0235,mild,mild,severe,40,no,Chronic dermatitis,263
+ST-0236,severe,moderate,mild,56,yes,Psoriasis,273
+ST-0237,mild,mild,none,29,no,Pityriasis rosea,361
+ST-0238,none,mild,none,50,no,Seborrheic dermatitis,40
+ST-0239,moderate,moderate,mild,39,no,Pityriasis rosea,345
+ST-0240,severe,severe,none,50,no,Seborrheic dermatitis,197
+ST-0241,moderate,moderate,none,9,no,Pityriasis rubra pilaris,240
+ST-0242,Moderate,mild,severe,42,no,Lichen planus,326
+ST-0243,moderate,Mild,moderate,17,no,Pityriasis rosea,95
+ST-0244,severe,mild,none,30,no,Psoriasis,176
+ST-0245,moderate,moderate,none,38,yes,Psoriasis,33
+ST-0246,moderate,mild,severe,41,yes,Lichen planus,36
+ST-0247,moderate,mild,severe,31,no,Chronic dermatitis,224
+ST-0248,moderate,moderate,none,52,no,Pityriasis rosea,279
+ST-0249,moderate,moderate,mild,55,yes,Psoriasis,273
+ST-0250,moderate,severe,moderate,46,no,Psoriasis,102
+ST-0251,mild,severe,none,53,no,Psoriasis,182
+ST-0252,moderate,moderate,none,31,no,Psoriasis,340
+ST-0253,moderate,moderate,mild,31,no,Psoriasis,275
+ST-0254,moderate,none, Severe,61,no,Chronic dermatitis,334
+ST-0255,severe,moderate,none,57,no,Psoriasis,335
+ST-0256,severe,severe,none,20,no,Psoriasis,69
+ST-0257, Moderate,mild,severe,39,yes,Lichen planus,36
+ST-0258,moderate,moderate,moderate,30,no,Seborrheic dermatitis,185
+ST-0259,MODERATE,mild,none,41,yes,Psoriasis,61
+ST-0260,moderate,moderate,moderate,42,no,Lichen planus,4
+ST-0261,moderate,moderate,moderate,36,no,Seborrheic dermatitis,35
+ST-0262,moderate,none,none,62,no,Lichen planus,49
+ST-0263,severe,mild,severe,9,no,Pityriasis rubra pilaris,20
+ST-0264,moderate,moderate,severe,42,no,Seborrheic dermatitis,177
+ST-0265,moderate,mild,severe,38,no,Lichen planus,326
+ST-0266, Mild,mild,mild,39,no,Chronic dermatitis,62
+ST-0267,moderate,severe,none,41,no,Seborrheic dermatitis,5
+ST-0268,moderate,mild,none,32,no,Psoriasis,330
+ST-0269,moderate,moderate,severe,7,yes,Psoriasis,351
+ST-0270,moderate,Mild,severe,24,no,Lichen planus,143
+ST-0271,moderate,none,none,56,no,Lichen planus,49
+ST-0272,moderate,mild,moderate,47,no,Lichen planus,249
+ST-0273,moderate,moderate,none,27,no,Psoriasis,320
+ST-0274,moderate,moderate,moderate,75,yes,Psoriasis,356
+ST-0275,moderate,moderate,moderate,40,no,Lichen planus,113
+ST-0276,severe,moderate,none,8,yes,Pityriasis rubra pilaris,348
+ST-0277,mild,none,MILD,24,no,Pityriasis rosea,67
+ST-0278,moderate,severe,none,22,no,Psoriasis,206
+ST-0279,moderate,moderate,none,62,no,Psoriasis,247
+ST-0280,moderate,mild,moderate,10,no,Pityriasis rubra pilaris,47
+ST-0281,moderate,moderate,moderate,42,no,Chronic dermatitis,204
+ST-0282,moderate,severe,none,28,no,Psoriasis,180
+ST-0283,moderate,moderate,mild,42,no,Chronic dermatitis,121
+ST-0284,moderate,mild,none,35,no,Pityriasis rosea,34
+ST-0285,mild,mild,none,49,no,Lichen planus,87
+ST-0286,moderate,mild,none,32,no,Pityriasis rosea,51
+ST-0287,moderate,mild,severe,27,no,Lichen planus,2
+ST-0288,moderate,moderate,mild,29, no ,Seborrheic dermatitis,76
+ST-0289,severe,moderate,Mild,60,no,Psoriasis,172
+ST-0290,moderate,moderate,none,39,no,Pityriasis rosea,219
+ST-0291,moderate,moderate,mild,69,no,Seborrheic dermatitis,284
+ST-0292,moderate,severe,none,28,yes,Psoriasis,292
+ST-0293,mild,mild,none,44,no,Seborrheic dermatitis,40
+ST-0294,moderate,moderate,mild,33,no,Psoriasis,311
+ST-0295,moderate,severe,none,69,no,Psoriasis,211
+ST-0296,moderate,severe,moderate,17,no,Seborrheic dermatitis,103
+ST-0297,moderate,mild,moderate,10,no,Pityriasis rubra pilaris,20
+ST-0298,mild,severe,none,66,no,Psoriasis,182
+ST-0299,moderate,none,moderate,46,no,Chronic dermatitis,342
+ST-0300,severe,moderate,severe,29,no,Lichen planus,314
+ST-0301,severe,severe,mild,46,no,Seborrheic dermatitis,286
+ST-0302,moderate,none,severe,68,no,Chronic dermatitis,334
+ST-0303,moderate,moderate,mild,18,no,Pityriasis rubra pilaris,347
+ST-0304,mild,mild,severe,36,no,Chronic dermatitis,265
+ST-0305,moderate,moderate,none,57,no,Psoriasis,153
+ST-0306,moderate,mild,mild,35,no,Lichen planus,287
+ST-0307,moderate,severe,MODERATE,15,no,Psoriasis,141
+ST-0308,moderate,moderate,moderate,51,no,Lichen planus,117
+ST-0309,severe,mild,none,54,no,Psoriasis,172
+ST-0310,severe,SEVERE,severe,52,yes,Seborrheic dermatitis,90
+ST-0311,moderate, severe ,mild,61,no,Psoriasis,336
+ST-0312,mild,mild,mild,14,no,Chronic dermatitis,227
+ST-0313,moderate,mild,mild,52, No,Lichen planus,364
+ST-0314, Mild,mild,severe,28,no,Chronic dermatitis,92
+ST-0315,moderate,moderate,severe,29,no,Lichen planus,300
+ST-0316,moderate,severe,moderate,6,yes,Psoriasis,1
+ST-0317,severe,mild,severe,45,no,Lichen planus,254
+ST-0318,severe,moderate,mild,21,yes,Psoriasis,248
+ST-0319,moderate,mild,mild,57,no,Pityriasis rosea,307
+ST-0320,moderate,moderate,mild,8,yes,Pityriasis rubra pilaris,239
+ST-0321,severe,mild,mild,43,yes,Psoriasis,53
+ST-0322,moderate, moderate ,severe,67,no,Lichen planus,14
+ST-0323,moderate,moderate,none,19,no,Pityriasis rosea,8
+ST-0324,severe,mild,none,28,no,Pityriasis rosea,322
+ST-0325,moderate,moderate,NONE,36,no,Seborrheic dermatitis,359
+ST-0326,moderate,moderate,severe,23,no,Lichen planus,169
+ST-0327,mild,moderate, Moderate,45,no,Lichen planus,114
+ST-0328,moderate, Moderate,moderate,36,no,Lichen planus,113
+ST-0329,severe,moderate, Mild,27,no,Pityriasis rosea,257
+ST-0330,none,none,mild,23,no,Psoriasis,88
+ST-0331,severe,mild,severe,45,no,Lichen planus,254
+ST-0332,moderate,mild,mild,31,no,Psoriasis,320
+ST-0333,severe,moderate,none,32,no,Psoriasis,176
+ST-0334,moderate,mild,Moderate,27,no,Seborrheic dermatitis,82
+ST-0335,moderate,moderate,severe,33,no,Lichen planus,314
+ST-0336,moderate,moderate,moderate,25,no,Chronic dermatitis,79
+ST-0337,severe, mild ,none,20,yes,Psoriasis,248
+ST-0338,moderate,mild, none,32,no,Psoriasis,294
+ST-0339,moderate,moderate,severe,31,no,Lichen planus,314
+ST-0340,moderate,none,moderate,55,no,Lichen planus,339
+ST-0341,severe,moderate,mild,30,no,Seborrheic dermatitis,76
+ST-0342,moderate,moderate,severe,9,no,Chronic dermatitis,115
+ST-0343,severe,moderate,moderate,27,no,Lichen planus,162
+ST-0344,severe,moderate,none,66,no,Psoriasis,319
+ST-0345,mild,moderate,mild,33,no,Seborrheic dermatitis,104
+ST-0346,mild,mild,mild,19,no,Chronic dermatitis,201
+ST-0347,moderate,mild,moderate,39,no,Chronic dermatitis,225
+ST-0348,mild,mild,mild,0,no,Psoriasis,119
+ST-0349,moderate,mild,none,21,no,Pityriasis rosea,306
+ST-0350,moderate,severe,severe,35,no,Lichen planus,191
+ST-0351,moderate,mild,severe,29,no,Seborrheic dermatitis,82
+ST-0352,moderate,mild,mild,52,no,Lichen planus,364
+ST-0353,moderate,severe,none,6,yes,Psoriasis,13
+ST-0354,moderate,mild,none,24,no,Pityriasis rosea,306
+ST-0355,severe,severe,moderate,46,no,Chronic dermatitis,68
+ST-0356,moderate,moderate,moderate,40,yes,Psoriasis,105
+ST-0357,moderate,moderate,Mild,34,no,Pityriasis rosea,345
+ST-0358,severe,moderate,moderate,60,no,Lichen planus,65
+ST-0359,moderate,mild,mild,50,no,Lichen planus,87
+ST-0360,moderate,mild,severe,65,no,Chronic dermatitis,298
+ST-0361,moderate,moderate,none,20,no,Psoriasis,183
+ST-0362,mild,mild,moderate,44,no,Chronic dermatitis,353
+ST-0363,moderate,moderate,moderate,45,yes,Psoriasis,105
+ST-0364,severe,moderate,none,55,no,Psoriasis,172
+ST-0365,severe,moderate,mild,52,no,Seborrheic dermatitis,159
+ST-0366,moderate,mild,moderate,14,no,Pityriasis rosea,74
+ST-0367,severe,moderate,none,21,yes,Psoriasis,248
+ST-0368,severe,moderate,moderate,29,no,Lichen planus,363
+ST-0369,severe,moderate, NONE,48,no,Seborrheic dermatitis,21
+ST-0370,moderate,moderate,moderate,45,no,Lichen planus,127
+ST-0371,moderate,moderate,none,26,no,Pityriasis rosea,8
+ST-0372,severe,severe,none,26,no,Psoriasis,245
+ST-0373,severe,severe,none,25,yes,Psoriasis,272
+ST-0374,moderate,severe,mild,23,no,Seborrheic dermatitis,125
+ST-0375,moderate,mild,severe,48,no,Lichen planus,315
+ST-0376,MODERATE,moderate,severe,21,no,Seborrheic dermatitis,195
+ST-0377,severe,severe,severe,52,no,Chronic dermatitis,299
+ST-0378,moderate,moderate,none,43,no,Pityriasis rosea,271
+ST-0379,moderate,moderate, none ,45,no,Pityriasis rosea,279
+ST-0380,mild,none,moderate,29,no,Chronic dermatitis,154
+ST-0381,severe,mild,mild,30,no,Chronic dermatitis,338
+ST-0382,moderate,moderate,severe,24,no,Lichen planus,314
+ST-0383,moderate,moderate,mild,62,yes,Psoriasis,233
+ST-0384,moderate,moderate,none,17,no,Pityriasis rubra pilaris,344
+ST-0385,mild,moderate,mild,50,no,Seborrheic dermatitis,48
+ST-0386,severe,moderate,moderate,49,no,Lichen planus,214
+ST-0387,moderate,moderate,none,23,no,Psoriasis,183
+ST-0388,severe,moderate,mild,17,yes,Seborrheic dermatitis,278
+ST-0389,severe,moderate,moderate,57,yes,Psoriasis,243
+ST-0390,mild,mild,mild,49,No,Chronic dermatitis,73
+ST-0391,moderate,moderate,moderate,31,no,Lichen planus,213
+ST-0392,moderate,moderate,mild,39, no ,Pityriasis rosea,346
+ST-0393,moderate,moderate,moderate,44,no,Chronic dermatitis,22
+ST-0394,Mild,moderate,severe,28,no,Lichen planus,312
+ST-0395,none,mild,severe,59,no,Chronic dermatitis,84
+ST-0396,moderate,severe,moderate,68,no,Pityriasis rosea,136
+ST-0397,moderate,mild,severe,22,no,Lichen planus,18
+ST-0398,moderate,mild,mild,9,no,Pityriasis rubra pilaris,26
+ST-0399,moderate,severe,severe,40,NO,Lichen planus,191
+ST-0400,none,mild,severe,34,no,Chronic dermatitis,44
+ST-0401,mild,mild,none,59,no,Chronic dermatitis,97
+ST-0402,mild,moderate,none,54,no,Pityriasis rosea,280
+ST-0403,mild,severe,none,71,no,Psoriasis,211
+ST-0404,severe,moderate,none,54,yes,Psoriasis,205
+ST-0405,moderate,moderate,none,30,no,Pityriasis rosea,281
+ST-0406,severe,moderate,none,28,no,Pityriasis rosea,269
+ST-0407,moderate,mild,moderate,14,no,Pityriasis rosea,129
+ST-0408,moderate,moderate,severe,25,no,Lichen planus,143
+ST-0409,moderate,moderate,severe,15,no,Lichen planus,94
+ST-0410,moderate,severe,severe,27,no,Psoriasis,123
+ST-0411,moderate, Mild,mild,9,no,Pityriasis rubra pilaris,47
+ST-0412,moderate,moderate,moderate,21,no,Seborrheic dermatitis,195
+ST-0413,mild, moderate ,severe,50,no,Lichen planus,114
+ST-0414,moderate,mild,mild,35,no,Chronic dermatitis,262
+ST-0415,severe,severe,none,15,no,Psoriasis,173
+ST-0416,moderate,mild,moderate,27,no,Lichen planus,253
+ST-0417,moderate,moderate,Mild,55,yes,Psoriasis,237
+ST-0418,mild,mild,moderate,18,no,Pityriasis rosea,67
+ST-0419,severe,moderate,moderate,7,no,Seborrheic dermatitis,31
+ST-0420,moderate,moderate,mild,12,yes,Pityriasis rubra pilaris,266
+ST-0421,mild,mild,none,50,no,Seborrheic dermatitis,40
+ST-0422,moderate,moderate,none,43,no,Seborrheic dermatitis,5
+ST-0423,moderate,moderate,mild,60,Yes,Psoriasis,233
+ST-0424,moderate,severe,none,29,no,Psoriasis,180
+ST-0425,moderate,mild,moderate,5,no,Chronic dermatitis,295
+ST-0426,severe,mild,severe,47,no,Lichen planus,254
+ST-0427,moderate,moderate,severe,56,no,Lichen planus,7
+ST-0428,moderate,severe,moderate,48,no,Seborrheic dermatitis,187
+ST-0429,moderate,mild,none,8,no,Pityriasis rubra pilaris,71
+ST-0430,mild,mild,none,27,no,Pityriasis rosea,58
+ST-0431,moderate,mild,moderate,36,no,Lichen planus,326
+ST-0432,moderate,severe,none,24,Yes,Psoriasis,292
+ST-0433,moderate,moderate,none,16,no,Pityriasis rubra pilaris,344
+ST-0434,moderate,mild,severe,40,no,Lichen planus,326
+ST-0435,moderate,moderate,severe,9,no,Chronic dermatitis,115
+ST-0436,mild,severe,mild,23,yes,Psoriasis,151
+ST-0437,moderate,moderate,mild,52,no,Psoriasis,246
+ST-0438,moderate,mild,none,46,no,Chronic dermatitis,337
+ST-0439,severe,mild,mild,26, no ,Pityriasis rosea,257
+ST-0440,moderate,severe,none,72,no,Psoriasis,211
+ST-0441,mild,mild,severe,24,no,Chronic dermatitis,147
+ST-0442,moderate, severe ,severe,31,no,Psoriasis,32
+ST-0443,severe,severe,mild,21,yes,Psoriasis,10
+ST-0444,moderate,severe,severe,32,no,Psoriasis,139
+ST-0445,severe,severe,moderate,35,no,Seborrheic dermatitis,120
+ST-0446,moderate,moderate,mild,56,yes,Psoriasis,273
+ST-0447,severe,moderate,none,52,no,Seborrheic dermatitis,21
+ST-0448,mild,mild,none,51,no,Seborrheic dermatitis,40
+ST-0449,moderate,mild,moderate,24,no,Lichen planus,94
+ST-0450,moderate,mild,none,36,no,Psoriasis,294
+ST-0451,moderate, severe ,none,50,no,Psoriasis,282
+ST-0452,moderate,severe,severe,27,no,Psoriasis,32
+ST-0453,severe,moderate,none,53,no,Psoriasis,210
+ST-0454,moderate,moderate,none,45,no,Psoriasis,52
+ST-0455,MILD,mild,mild,0,no,Psoriasis,119
+ST-0456,severe,severe,Severe,14,no,Seborrheic dermatitis,164
+ST-0457,moderate,moderate,none,35,no,Pityriasis rosea,219
+ST-0458,none,mild,moderate,54,no,Chronic dermatitis,54
+ST-0459,mild,moderate,none,39,No,Seborrheic dermatitis,104
+ST-0460,moderate,moderate,severe,54,no,Chronic dermatitis,299
+ST-0461,severe,moderate,moderate,28,no,Psoriasis,124
+ST-0462,severe,severe,moderate,39,no,Psoriasis,86
+ST-0463,moderate,moderate,moderate,34,no,Seborrheic dermatitis,35
+ST-0464,mild,mild,severe,29,no,Chronic dermatitis,92
+ST-0465,moderate,moderate,moderate,62,no,Lichen planus,14
+ST-0466,severe,mild,moderate,69,no,Chronic dermatitis,334
+ST-0467,moderate,mild,none,38,No,Psoriasis,330
+ST-0468,moderate,mild, none,37,no,Pityriasis rosea,303
+ST-0469,mild,mild,moderate,65,no,Chronic dermatitis,341
+ST-0470,mild,moderate,none,45,no,Psoriasis,291
+ST-0471,moderate,none,moderate,58,no,Chronic dermatitis,354
+ST-0472,mild,mild,moderate,49,no,Chronic dermatitis,73
+ST-0473,moderate,moderate,moderate,26,no,Seborrheic dermatitis,195
+ST-0474,mild,mild,severe,29,no,Lichen planus,143
+ST-0475,severe,moderate, Moderate,22,no,Seborrheic dermatitis,164
+ST-0476,mild,moderate,severe,52,no,Lichen planus,29
+ST-0477,mild,mild,mild,53,no,Lichen planus,72
+ST-0478,severe,mild,severe,15,no,Seborrheic dermatitis,164
+ST-0479,severe,severe,none,51,no,Seborrheic dermatitis,21
+ST-0480,severe,moderate,none,31,no,Psoriasis,176
+ST-0481,moderate,moderate,severe,36,no,Seborrheic dermatitis,177
+ST-0482,none,mild,mild,53,No,Chronic dermatitis,73
+ST-0483,mild,mild,none,69,no,Chronic dermatitis,101
+ST-0484,mild,mild,none,66,no,Pityriasis rosea,41
+ST-0485,moderate,moderate,none,48,no,Psoriasis,317
+ST-0486,severe,moderate,none,48,no,Seborrheic dermatitis,199
+ST-0487,mild,moderate,mild,60,no,Pityriasis rosea,258
+ST-0488,mild,mild,moderate,37,no,Chronic dermatitis,224
+ST-0489,moderate,moderate,none,7,yes,Pityriasis rubra pilaris,163
+ST-0490,mild,moderate,moderate,35,no,Seborrheic dermatitis,104
+ST-0491,severe,mild,severe,47,No,Lichen planus,254
+ST-0492,severe,severe,mild,11,no,Psoriasis,42
+ST-0493,moderate,moderate, Moderate,50,yes,Psoriasis,243
+ST-0494,mild,mild,severe,49,no,Lichen planus,327
+ST-0495,moderate,moderate,mild,39,no,Seborrheic dermatitis,70
+ST-0496,moderate,severe,mild,25,no,Psoriasis,283
+ST-0497,severe,mild,none,30,no,Pityriasis rosea,220
+ST-0498,moderate,mild,mild,34,NO,Psoriasis,330
+ST-0499,severe,moderate,mild,15,no,Psoriasis,42
+ST-0500,moderate,mild,severe,45,no,Pityriasis rosea,46
+ST-0501,severe,mild,mild,7,no,Seborrheic dermatitis,83
+ST-0502,moderate,severe,severe,57,no,Lichen planus,7
+ST-0503,severe,moderate,severe,48,yes,Seborrheic dermatitis,90
+ST-0504,moderate,mild,none,20,no,Psoriasis,305
+ST-0505,moderate,moderate,mild,38,no,Psoriasis,311
+ST-0506,moderate,moderate,severe,17,no,Chronic dermatitis,115
+ST-0507,none,Mild,moderate,13,no,Chronic dermatitis,200
+ST-0508,severe,moderate,moderate,27,no,Seborrheic dermatitis,116
+ST-0509,moderate,mild,moderate,43,No,Chronic dermatitis,225
+ST-0510,moderate,moderate,none,36,no,Seborrheic dermatitis,198
+ST-0511,mild,mild,severe,39,no,Lichen planus,144
+ST-0512,moderate,severe,severe,38,no,Lichen planus,191
+ST-0513,severe,mild,moderate,13,no,Pityriasis rosea,129
+ST-0514,moderate,mild,severe,26,no,Lichen planus,57
+ST-0515,mild, mild ,moderate,69,no,Chronic dermatitis,341
+ST-0516, Severe,moderate,severe,62,no,Psoriasis,142
+ST-0517,moderate,moderate,none,56,no,Psoriasis,153
+ST-0518,moderate,moderate,none,35,no,Pityriasis rosea,321
+ST-0519,severe,moderate,none,65,no,Psoriasis,234
+ST-0520,mild,none,mild,6,no,Pityriasis rubra pilaris,26
+ST-0521,mild,mild,none,16,no,Chronic dermatitis,128
+ST-0522,moderate,severe,none,19,no,Psoriasis,173
+ST-0523, moderate ,moderate,mild,35,no,Psoriasis,275
+ST-0524,severe,mild, NONE,38, Yes,Psoriasis,61
+ST-0525,moderate,mild,moderate,63,no,Psoriasis,77
+ST-0526,moderate,none,moderate,6,no,Chronic dermatitis,295
+ST-0527, moderate ,moderate,moderate,42,no,Lichen planus,108
+ST-0528,moderate,mild,moderate,44,no,Seborrheic dermatitis,91
+ST-0529,moderate,severe,severe,29,no,Seborrheic dermatitis,16
+ST-0530,severe,moderate,moderate,47,no,Psoriasis,152
+ST-0531,moderate,severe,moderate,53,no,Lichen planus,117
+ST-0532,moderate,moderate,moderate,33,no,Lichen planus,179
+ST-0533,moderate,moderate,mild,22,no,Seborrheic dermatitis,125
+ST-0534,mild,mild,none,39,no,Pityriasis rosea,51
+ST-0535,mild,moderate,none,32,no,Pityriasis rosea,260
+ST-0536, Severe,moderate,none,3,yes,Pityriasis rubra pilaris,343
+ST-0537,moderate,severe,moderate,49,no,Seborrheic dermatitis,156
+ST-0538,severe,moderate,mild,16,yes,Seborrheic dermatitis,278
+ST-0539,moderate,moderate,none,55,no,Psoriasis,246
+ST-0540,moderate,mild,none,40,no,Lichen planus,287
+ST-0541,severe,mild,none,50,no,Pityriasis rosea,325
+ST-0542,severe, Moderate,mild,9,no,Psoriasis,304
+ST-0543,severe,mild,mild,33,no,Lichen planus,50
+ST-0544,moderate,Moderate,mild,55,no,Psoriasis,293
+ST-0545,mild,mild,moderate,33,no,Chronic dermatitis,297
+ST-0546,moderate,moderate,severe,8,yes,Psoriasis,351
+ST-0547,MODERATE,moderate,mild,32,no,Seborrheic dermatitis,70
+ST-0548,moderate,moderate,moderate,43,no,Psoriasis,329
+ST-0549,mild,mild,none,59,no,Chronic dermatitis,97
+ST-0550,moderate,moderate,none,36, No,Pityriasis rosea,321
+ST-0551,severe,moderate, none,41,no,Pityriasis rosea,269
+ST-0552,moderate,moderate,severe,21,no,Lichen planus,169
+ST-0553,moderate,severe,none,49,no,Psoriasis,309
+ST-0554,mild,mild,severe,49,no,Lichen planus,327
+ST-0555,moderate,moderate,moderate,49,no,Lichen planus,108
+ST-0556,mild,moderate,severe,34,no,Seborrheic dermatitis,150
+ST-0557,moderate,severe,none,27,yes,Psoriasis,292
+ST-0558,severe,moderate,severe,43,no,Lichen planus,217
+ST-0559,moderate,moderate,severe,35,no,Lichen planus,300
+ST-0560,moderate,severe,mild,48,no,Seborrheic dermatitis,286
+ST-0561,mild,Mild,mild,23,no,Psoriasis,135
+ST-0562,moderate,mild,none,10,yes,Pityriasis rubra pilaris,122
+ST-0563,mild,mild,mild,24,no,Chronic dermatitis,201
+ST-0564,severe,severe,none,9,yes,Pityriasis rubra pilaris,348
+ST-0565,mild,none,none,67,no,Chronic dermatitis,101
+ST-0566,mild,mild,moderate,61,no,Seborrheic dermatitis,161
+ST-0567,moderate,moderate,moderate,53,no,Chronic dermatitis,202
+ST-0568,moderate,severe,Mild,33,no,Seborrheic dermatitis,76
+ST-0569,moderate,mild,none,13,no,Pityriasis rosea,308
+ST-0570,moderate,mild,moderate,57,no,Chronic dermatitis,354
+ST-0571,severe,severe,mild,16, No,Psoriasis,283
+ST-0572,moderate, Moderate,none,50,no,Pityriasis rosea,271
+ST-0573,moderate,moderate,moderate,37,no,Chronic dermatitis,204
+ST-0574,moderate,moderate,none,31,no,Seborrheic dermatitis,43
+ST-0575,moderate,moderate, none,52,no,Psoriasis,153
+ST-0576,moderate,moderate,moderate,40,no,Lichen planus,113
+ST-0577,moderate,mild,severe,44,no,Pityriasis rosea,46
+ST-0578,severe,moderate,none,37,no,Psoriasis,365
+ST-0579,moderate,moderate,moderate,23, No,Seborrheic dermatitis,116
+ST-0580,severe,moderate,none,46,no,Seborrheic dermatitis,159
+ST-0581,moderate,mild,severe,24,no,Lichen planus,38
+ST-0582,mild,mild,none,35,no,Pityriasis rosea,51
+ST-0583,moderate,none,severe,64,no,Chronic dermatitis,334
+ST-0584,moderate,moderate,moderate,33,no,Lichen planus,179
+ST-0585,moderate, moderate ,moderate,54,no,Lichen planus,117
+ST-0586,moderate,moderate,moderate,60,yes,Psoriasis,233
+ST-0587,severe,severe,none,36,yes,Psoriasis,63
+ST-0588,moderate,mild,moderate,34,no,Lichen planus,155
+ST-0589,moderate,moderate,severe,40,no,Psoriasis,131
+ST-0590,severe,mild,mild,45,no,Pityriasis rosea,325
+ST-0591,moderate,severe,severe,38,no,Lichen planus,191
+ST-0592,moderate,severe,moderate,52, no ,Seborrheic dermatitis,187
+ST-0593,mild,mild,mild,22,NO,Pityriasis rosea,67
+ST-0594,moderate,moderate,none,58,no,Psoriasis,246
+ST-0595,severe,moderate,none,52,yes,Psoriasis,205
+ST-0596,severe,severe,mild,38,no,Psoriasis,86
+ST-0597,moderate,mild,none,31,no,Psoriasis,294
+ST-0598,severe,moderate,moderate,26,no,Seborrheic dermatitis,75
+ST-0599,mild,none,none,39,no,Pityriasis rosea,51
+ST-0600,moderate,severe,none,42,no,Psoriasis,309

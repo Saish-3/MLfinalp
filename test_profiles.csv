@@ -1,0 +1,9 @@
+profile_id,inputs,expected_group,app_group,top_probability,match
+P01,"erythema=moderate, scaling=moderate, itching=mild, family_history=no, age=39",Psoriasis,Pityriasis rosea,0.5796,False
+P02,"erythema=moderate, scaling=moderate, itching=moderate, family_history=no, age=34",Seborrheic dermatitis,Seborrheic dermatitis,0.7119,True
+P03,"erythema=moderate, scaling=moderate, itching=moderate, family_history=no, age=40",Lichen planus,Lichen planus,0.8618,True
+P04,"erythema=moderate, scaling=moderate, itching=none, family_history=no, age=35",Pityriasis rosea,Pityriasis rosea,0.6069,True
+P05,"erythema=mild, scaling=mild, itching=moderate, family_history=no, age=36",Chronic dermatitis,Chronic dermatitis,1.0,True
+P06,"erythema=moderate, scaling=moderate, itching=none, family_history=no, age=10",Pityriasis rubra pilaris,Pityriasis rubra pilaris,1.0,True
+P07,"erythema=moderate, scaling=moderate, itching=moderate, family_history=no, age=37",Seborrheic dermatitis,Seborrheic dermatitis,0.7119,True
+P08,"erythema=moderate, scaling=moderate, itching=moderate, family_history=no, age=25",Seborrheic dermatitis,Seborrheic dermatitis,0.4024,True
